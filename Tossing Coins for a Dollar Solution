@@ -46,7 +46,7 @@ int main() {
 
    
     while (balance < 1.0) {
-        // Toss the coins
+       
         quarter.toss();
         dime.toss();
         nickel.toss();
