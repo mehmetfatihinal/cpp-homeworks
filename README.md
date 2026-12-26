@@ -1,16 +1,16 @@
 # cpp-homeworks
 
-C++ ile çözülmüş temel programlama ödevleri ve simülasyon uygulamaları.
+Introductory C++ programming assignments and simulation exercises.
 
-## Dosyalar
+## Files
 
-- `Coin-Toss-Simulator-Solution.cpp` — Yazı-tura simülasyonu
-- `Fishing-Game-Simulation-Solution.cpp` — Balık tutma oyunu simülasyonu
-- `Mortgage-Payment-Solution.cpp` — Konut kredisi ödeme hesaplama
-- `Payroll-Problem-Solution.cpp` — Maaş bordrosu hesaplama
-- `Tossing-Coins-for-a-Dollar-Solution.cpp` — 1 dolar toplama yazı-tura oyunu
+- `Coin-Toss-Simulator-Solution.cpp` — Coin toss simulator
+- `Fishing-Game-Simulation-Solution.cpp` — Fishing game simulation
+- `Mortgage-Payment-Solution.cpp` — Mortgage payment calculator
+- `Payroll-Problem-Solution.cpp` — Payroll calculator
+- `Tossing-Coins-for-a-Dollar-Solution.cpp` — Tossing coins for a dollar game
 
-## Derleme ve Çalıştırma
+## Compilation and Execution
 
 ```bash
 g++ -std=c++17 Coin-Toss-Simulator-Solution.cpp -o solution && ./solution
